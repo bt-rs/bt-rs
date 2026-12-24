@@ -36,4 +36,4 @@ I take consoles and games apart to see what they can really do, then publish the
 - **[PS5Debug-studio](https://github.com/alfizari/PS5Debug-studio/pull/5)**: a lock for a bug that stops every game from starting until you restart the console. Waiting for review.
 - **[remoteplay_unlock](https://github.com/earthonion/remoteplay_unlock/pull/5)**: how to run its scanner without a USB drive. Waiting for review.
 
-No game files, keys or exploits in any of these.
+There are no game files, keys or exploits in any of my own repos.
